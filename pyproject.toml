@@ -1,0 +1,22 @@
+[project]
+name = "pickleball-data-analysis"
+description = "A general data science project for pickleball data analysis."
+version = "0.1.0"
+authors = ["Kris <your.email@example.com>"]
+dependencies = [
+    "pandas>=2.2.2",
+    "numpy>=1.26.4",
+    "matplotlib>=3.8.4",
+    "scikit-learn>=1.5.0",
+    "seaborn>=0.13.2",
+    "jupyter>=1.0.0",
+    "polars>=1.35.1",
+    "kaggle>=1.7.4.5",
+]
+
+[project.optional-dependencies]
+notebook = ["jupyterlab", "ipykernel"]
+visualization = ["plotly", "seaborn"]
+ml = ["scikit-learn", "xgboost"]
+
+
